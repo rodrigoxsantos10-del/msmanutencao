@@ -11,7 +11,7 @@
 - Não faz: padrão de entrada de energia e cerca elétrica
 
 ## Área de atendimento
-- Luziânia-GO (Centro, Jardim Ingá, Parque Estrela Dalva, Setor Mandu, Jardim Luzília, Parque Alvorada e demais bairros) e região
+- Luziânia-GO (Centro, Jardim Ingá, Parque Estrela Dalva, Setor Mandu, Jardim Luzília, Parque Alvorada e demais bairros), Valparaíso de Goiás, Cidade Ocidental, Novo Gama e Distrito Federal
 
 ## Horário
 - Segunda a sexta, das 7h às 19h, e sábado, das 7h às 12h
@@ -26,6 +26,13 @@
 - Disjuntor desarmando: https://rodrigoxsantos10-del.github.io/msmanutencao/disjuntor-desarmando-luziania.html
 - Quanto custa um eletricista: https://rodrigoxsantos10-del.github.io/msmanutencao/quanto-custa-eletricista-luziania.html
 - Bairros atendidos: https://rodrigoxsantos10-del.github.io/msmanutencao/eletricista-bairros-luziania.html
+- Chuveiro, tomadas e interruptores: https://rodrigoxsantos10-del.github.io/msmanutencao/chuveiro-tomadas-luziania.html
+- Iluminação LED: https://rodrigoxsantos10-del.github.io/msmanutencao/iluminacao-led-luziania.html
+- Eletricista para fazenda e chácara: https://rodrigoxsantos10-del.github.io/msmanutencao/eletricista-rural-luziania.html
+- Eletricista no Jardim Ingá: https://rodrigoxsantos10-del.github.io/msmanutencao/eletricista-jardim-inga-luziania.html
+- Eletricista em Valparaíso de Goiás: https://rodrigoxsantos10-del.github.io/msmanutencao/eletricista-valparaiso-de-goias.html
+- Eletricista em Cidade Ocidental: https://rodrigoxsantos10-del.github.io/msmanutencao/eletricista-cidade-ocidental.html
+- Eletricista em Novo Gama: https://rodrigoxsantos10-del.github.io/msmanutencao/eletricista-novo-gama.html
 
 ## Contato
 - WhatsApp e telefone: (61) 98121-4135
