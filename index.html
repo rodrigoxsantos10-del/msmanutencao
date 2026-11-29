@@ -329,8 +329,8 @@
 
     <section class="hero" aria-labelledby="titulo-principal">
         <div class="hero-miolo">
-            <h1 id="titulo-principal">MS Manutenção Elétrica</h1>
-            <p class="hero-sub">Manutenção Corretiva, Preventiva e Comandos Elétricos em Luziânia - GO e Entorno</p>
+            <h1 id="titulo-principal">Eletricista em Luziânia-GO</h1>
+            <p class="hero-sub">MS Manutenção Elétrica: instalação e manutenção elétrica residencial e predial e instalação de wallbox em Luziânia - GO e região</p>
 
             <!-- CAIXA DE CONVERSÃO: BOTÕES GRANDES, CENTRALIZADOS, FÁCEIS DE TOCAR -->
             <div class="cta-box">
@@ -553,24 +553,6 @@
       <a class="msf-btn msf-tel" href="tel:+5561981214135">📞 Ligar agora: (61) 98121-4135</a>
       <p class="msf-obs">Atendimento de segunda a sexta, das 7h às 19h, e sábado, das 7h às 12h · Luziânia e região</p>
     </div>
-    <p class="msf-ou">Prefere que a gente te chame? Deixe seu contato:</p>
-    <form id="msf-form" novalidate>
-      <input type="text" name="empresa_site" class="msf-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <label>Nome<input name="nome" required autocomplete="name"></label>
-      <label>Telefone (DDD + número)<input name="telefone" required inputmode="tel" autocomplete="tel"></label>
-      <label>Cidade<input name="cidade" required autocomplete="address-level2"></label>
-      <label>Tipo de serviço
-        <select name="tipo_servico" required>
-          <option value="">Selecione</option>
-          <option>Residencial</option><option>Comercial</option>
-          <option>Comandos/Motores</option><option>EV Charger</option>
-        </select>
-      </label>
-      <label class="msf-lgpd"><input type="checkbox" name="aceite" required>
-        Autorizo o uso destes dados para contato sobre o orçamento.</label>
-      <button type="submit">Enviar solicitação</button>
-      <p id="msf-status" role="status" aria-live="polite"></p>
-    </form>
   </div>
 </section>
 <style>
@@ -590,33 +572,7 @@
 .msf-obs{margin:0;font-size:.85rem;text-align:center;color:var(--texto-suave)}
 .msf-ou{font-size:.9rem;margin:0 0 10px;color:var(--texto-suave)}
 </style>
-<script>
-(function(){
-  var WEBHOOK='https://hook.us2.make.com/gjjw1e8e20fba1ljsn7djqrvyji3e2un', ZAP='5561981214135';
-  var f=document.getElementById('msf-form'); if(!f) return;
-  var st=document.getElementById('msf-status'), btn=f.querySelector('button');
-  f.addEventListener('submit',function(e){
-    e.preventDefault();
-    if(f.empresa_site.value) return;
-    var tel=f.telefone.value.replace(/\D/g,''); if(tel.indexOf('55')!==0) tel='55'+tel;
-    if(!f.nome.value.trim()||!f.cidade.value.trim()||!f.tipo_servico.value||!f.aceite.checked||tel.length<12||tel.length>13){
-      st.textContent='Confira os campos e o aceite.'; return;
-    }
-    var p=new URLSearchParams({nome:f.nome.value.trim(),telefone:tel,cidade:f.cidade.value.trim(),
-      tipo_servico:f.tipo_servico.value,origem:location.href,
-      gclid:new URLSearchParams(location.search).get('gclid')||'',data_envio:new Date().toISOString()});
-    btn.disabled=true; st.textContent='Enviando...';
-    var c=new AbortController(), t=setTimeout(function(){c.abort()},8000);
-    (WEBHOOK.indexOf('https://')===0?fetch(WEBHOOK,{method:'POST',mode:'no-cors',body:p,signal:c.signal}):Promise.reject())
-      .then(function(){st.textContent='Recebemos sua solicitação. Em breve entraremos em contato.';f.reset();if(typeof gtag==='function')gtag('event','conversion',{'send_to':'AW-11471703423/8kKYCIWuragdEP-akd4q'});})
-      .catch(function(){
-        st.textContent='Não foi possível enviar. Abrindo o WhatsApp para você.';
-        window.open('https://wa.me/'+ZAP+'?text='+encodeURIComponent('Olá, quero um orçamento: '+f.tipo_servico.value+' em '+f.cidade.value),'_blank');
-      })
-      .finally(function(){clearTimeout(t);btn.disabled=false;});
-  });
-})();
-</script>
+
 
     <footer>
         <div class="rodape-miolo">
