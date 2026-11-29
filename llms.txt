@@ -14,7 +14,7 @@
 - Luziânia-GO (Centro, Jardim Ingá, Parque Estrela Dalva, Setor Mandu, Jardim Luzília, Parque Alvorada e demais bairros) e região
 
 ## Horário
-- Segunda a domingo, das 7h às 19h
+- Segunda a sexta, das 7h às 19h, e sábado, das 7h às 12h
 
 ## Páginas principais
 - Início: https://rodrigoxsantos10-del.github.io/msmanutencao/
