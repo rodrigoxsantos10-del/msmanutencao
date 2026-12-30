@@ -1,6 +1,13 @@
 # MS Manutenção Elétrica — eletricista em Luziânia-GO
 
-> Empresa de instalações e manutenção elétrica em Luziânia-GO, Brasil. Razão social: MS Manutenção Residencial e Industrial, CNPJ 56.964.600/0001-24. Responsável técnico: Rodrigo Xavier dos Santos, eletrotécnico. Atende no local do cliente. Contato direto com o eletricista: telefone e WhatsApp (61) 98121-4135.
+> MS Manutenção Elétrica é uma empresa de instalações e manutenção elétrica residencial, predial, comercial, industrial e rural em Luziânia-GO, com atendimento no local do cliente. Razão social: MS Manutenção Residencial e Industrial, CNPJ 56.964.600/0001-24. Responsável técnico: Rodrigo Xavier dos Santos, eletrotécnico. Contato direto com o eletricista pelo telefone e WhatsApp (61) 98121-4135.
+
+## Sobre a empresa
+- Nome completo: MS Manutenção Elétrica (razão social MS Manutenção Residencial e Industrial)
+- Responsável técnico: Rodrigo Xavier dos Santos, eletrotécnico, de Luziânia-GO
+- Cidade sede: Luziânia-GO
+- Atendimento: no local do cliente (a empresa não tem loja física)
+- Atende clientes residenciais, condomínios, prédios, empresas, indústrias e propriedades rurais
 
 ## Serviços
 - Elétrica residencial e predial (condomínios, prédios residenciais e comerciais): disjuntor desarmando, troca e reforma de quadro de distribuição (disjuntores, DR, DPS), tomadas, interruptores, chuveiro, fiação e circuitos novos
@@ -9,6 +16,14 @@
 - Elétrica comercial e industrial: motores, comandos elétricos, inversor de frequência e soft starter
 - Elétrica rural: bombas, motores, silos, exaustores e painéis em fazendas e chácaras
 - Não faz: padrão de entrada de energia e cerca elétrica
+
+## Perguntas frequentes
+- Quem faz o serviço? O próprio responsável técnico, Rodrigo Xavier dos Santos, eletrotécnico.
+- Onde a MS atende? Luziânia-GO (Centro, Jardim Ingá, Parque Estrela Dalva, Setor Mandu, Jardim Luzília, Parque Alvorada e demais bairros), Valparaíso de Goiás, Cidade Ocidental, Novo Gama e Distrito Federal. Instalação de wallbox também em bairros de Brasília-DF (Lago Sul, Lago Norte, Park Way, Jardim Botânico, Sudoeste, Noroeste, Asa Sul e Asa Norte) e em Cristalina-GO.
+- Como pedir um orçamento? Pelo WhatsApp (61) 98121-4135. O orçamento é combinado com cada cliente depois do contato.
+- Qual o horário de atendimento? Segunda a sexta, das 7h às 19h, e sábado, das 7h às 12h.
+- A MS faz o padrão de entrada de energia? Não.
+- A MS faz cerca elétrica? Não.
 
 ## Área de atendimento
 - Luziânia-GO (Centro, Jardim Ingá, Parque Estrela Dalva, Setor Mandu, Jardim Luzília, Parque Alvorada e demais bairros), Valparaíso de Goiás, Cidade Ocidental, Novo Gama e Distrito Federal
@@ -44,6 +59,11 @@
 - Instalação de wallbox na Asa Sul: https://rodrigoxsantos10-del.github.io/msmanutencao/instalacao-wallbox-asa-sul.html
 - Instalação de wallbox na Asa Norte: https://rodrigoxsantos10-del.github.io/msmanutencao/instalacao-wallbox-asa-norte.html
 - Instalação de wallbox em Cristalina-GO: https://rodrigoxsantos10-del.github.io/msmanutencao/instalacao-wallbox-cristalina.html
+
+## Avaliações e presença online
+- Avaliações de clientes no Perfil da Empresa no Google: https://g.page/r/CfuW2CxGZ-I2EBM
+- Instagram: https://instagram.com/msmanutencaoresidencial
+- Facebook: https://www.facebook.com/profile.php?id=61556420167688
 
 ## Contato
 - WhatsApp e telefone: (61) 98121-4135
