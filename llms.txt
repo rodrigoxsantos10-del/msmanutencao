@@ -60,11 +60,31 @@
 - Instalação de wallbox na Asa Norte: https://rodrigoxsantos10-del.github.io/msmanutencao/instalacao-wallbox-asa-norte.html
 - Instalação de wallbox em Cristalina-GO: https://rodrigoxsantos10-del.github.io/msmanutencao/instalacao-wallbox-cristalina.html
 
+## Instalação de wallbox (carregador de carro elétrico)
+- A MS Manutenção instala wallbox e carregador de carro elétrico em casas, condomínios e empresas de Luziânia (incluindo o distrito do Jardim Ingá), Valparaíso de Goiás, Cidade Ocidental, Novo Gama, Cristalina e Brasília-DF.
+- A instalação inclui avaliação do quadro e da entrada de energia, circuito exclusivo do quadro até a vaga, disjuntor, DR do tipo indicado pelo fabricante, DPS, aterramento e teste de recarga com o carro, seguindo a NBR 5410 e a NBR 17019.
+- Instala os carregadores que acompanham carros BYD e GWM e wallbox de outras marcas com conector Tipo 2.
+- Orçamento: mão de obra e material separados; o valor depende principalmente da distância entre o quadro e a vaga. Para adiantar, o cliente manda pelo WhatsApp (61) 98121-4135 fotos do quadro e do medidor, o modelo do carro ou do carregador e a distância até a vaga.
+- A MS não faz a obra do padrão de entrada de energia; quando é preciso aumentar a carga, orienta o pedido à distribuidora (Equatorial Goiás ou Neoenergia Brasília).
+- Instalação de wallbox (guia completo, Luziânia, Entorno e Brasília): https://rodrigoxsantos10-del.github.io/msmanutencao/wallbox.html
+- Quanto custa instalar wallbox (o que muda o preço): https://rodrigoxsantos10-del.github.io/msmanutencao/quanto-custa-instalar-wallbox.html
+- Wallbox de 7, 11 ou 22 kW: qual escolher: https://rodrigoxsantos10-del.github.io/msmanutencao/potencia-wallbox-7-11-22-kw.html
+- Minha casa aguenta um wallbox?: https://rodrigoxsantos10-del.github.io/msmanutencao/minha-casa-aguenta-wallbox.html
+- Carregar carro elétrico na tomada comum: pode?: https://rodrigoxsantos10-del.github.io/msmanutencao/tomada-comum-carro-eletrico.html
+- Instalação de wallbox em condomínio e prédio: https://rodrigoxsantos10-del.github.io/msmanutencao/wallbox-condominio.html
+- Wallbox para BYD, GWM e outras marcas: https://rodrigoxsantos10-del.github.io/msmanutencao/wallbox-byd-gwm-carros-eletricos.html
+- ART ou TRT na instalação de wallbox: https://rodrigoxsantos10-del.github.io/msmanutencao/art-trt-instalacao-wallbox.html
+- Instalação de wallbox no Jardim Ingá (Luziânia): https://rodrigoxsantos10-del.github.io/msmanutencao/instalacao-wallbox-jardim-inga.html
+- Instalação de wallbox em Valparaíso de Goiás: https://rodrigoxsantos10-del.github.io/msmanutencao/instalacao-wallbox-valparaiso-de-goias.html
+- Instalação de wallbox em Cidade Ocidental: https://rodrigoxsantos10-del.github.io/msmanutencao/instalacao-wallbox-cidade-ocidental.html
+- Instalação de wallbox no Novo Gama: https://rodrigoxsantos10-del.github.io/msmanutencao/instalacao-wallbox-novo-gama.html
+
 ## Termos de busca (o que as pessoas procuram)
 - eletricista em Luziânia, eletricista Luziânia GO, eletricista perto de mim em Luziânia
 - eletricista residencial em Luziânia, eletricista predial em Luziânia, eletricista industrial em Luziânia
 - disjuntor desarmando em Luziânia, troca de quadro de distribuição em Luziânia, tomada e chuveiro em Luziânia
 - instalação de wallbox em Luziânia, instalação de carregador de carro elétrico em Luziânia, wallbox em Brasília e Lago Sul
+- instalador de wallbox no Jardim Ingá, em Valparaíso de Goiás, Cidade Ocidental e Novo Gama, wallbox em condomínio, quanto custa instalar wallbox, wallbox BYD, wallbox 7 kW
 - iluminação LED em Luziânia, elétrica rural em Luziânia, motores e painéis elétricos em Luziânia
 - eletricista em Valparaíso de Goiás, eletricista em Cidade Ocidental, eletricista em Novo Gama
 - MS Manutenção Elétrica, MS Manutenção Residencial e Industrial, MS Manutenção Luziânia
