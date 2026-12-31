@@ -83,3 +83,9 @@
   .wb .tabela td[data-label]:not([data-label=""])::before { content:attr(data-label); display:block; font-size:.78rem; font-weight:700; text-transform:uppercase; letter-spacing:.04em; color:#5b6680; margin-bottom:2px; }
   .wb .tabela td:first-child::before { color:rgba(255,255,255,.7) !important; }
 }
+
+/* Galeria de serviços reais */
+.wb .galeria { display:grid; gap:14px; grid-template-columns:repeat(auto-fit, minmax(200px,1fr)); margin-top:16px; }
+.wb .galeria figure { margin:0; }
+.wb .galeria img { width:100%; height:340px; object-fit:cover; border-radius:16px; display:block; }
+.wb .galeria figcaption { font-size:.88rem; color:#5b6680; margin-top:8px; line-height:1.4; }
