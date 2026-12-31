@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rodrigoxsantos10-del.github.io/msmanutencao/sitemap.xml

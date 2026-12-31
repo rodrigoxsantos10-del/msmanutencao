@@ -1,0 +1,81 @@
+/* ==========================================================
+   MS Manutenção Elétrica — cores da marca (laranja e azul-marinho) em todo o site
+   e estilo dos blocos de avaliações, serviços principais e passos. Só aparência.
+   ========================================================== */
+:root {
+    --amarelo: #F45A1C;
+    --amarelo-escuro: #b8400e;
+    --grafite: #12275A;
+    --grafite-2: #0b1a40;
+    --ms-laranja: #F45A1C;
+    --ms-azul: #12275A;
+    --ms-azul-2: #0b1a40;
+    --ms-claro: #f5f7fb;
+}
+body { background: var(--ms-claro); }
+
+/* Topo */
+.topo { background: rgba(11,26,64,.94); }
+.marca-raio { background: var(--ms-laranja); color: #fff; box-shadow: 0 0 0 4px rgba(244,90,28,.18); }
+
+/* Hero */
+.hero { background: radial-gradient(900px 500px at 85% 0%, rgba(244,90,28,.32), transparent 60%), linear-gradient(160deg, var(--ms-azul) 0%, var(--ms-azul-2) 100%); color: #fff; }
+.hero h1 { color: #fff; }
+.hero-sub { color: rgba(255,255,255,.86); }
+.btn-phone { background: var(--ms-laranja); color: #fff; border-color: var(--ms-laranja); }
+.btn-phone:hover { background: #d9480f; color: #fff; }
+
+/* Títulos e cartões */
+.section-title { color: var(--ms-azul); }
+.card::after { background: linear-gradient(90deg, var(--ms-laranja), #ff9a6b); }
+.card li::before { background: var(--ms-laranja); }
+.secao-industrial { background: linear-gradient(160deg, var(--ms-azul) 0%, var(--ms-azul-2) 100%); }
+.secao-ev .card li::before { background: var(--ms-laranja); }
+
+/* Fecho e rodapé */
+.fecho { background: linear-gradient(135deg, var(--ms-laranja) 0%, #d9480f 100%); color: #fff; }
+.fecho h2, .fecho p, .fecho strong { color: #fff; }
+.fecho .btn-phone { background: var(--ms-azul); border-color: var(--ms-azul); color: #fff; }
+footer { background: var(--ms-azul-2); }
+
+/* Selo de avaliações no hero */
+.selo-google { display: inline-flex; align-items: center; gap: 8px; margin: 14px 0 4px; padding: 8px 14px; border-radius: 999px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.22); color: #fff; font-weight: 700; font-size: .92rem; text-decoration: none; }
+.selo-google:hover { background: rgba(255,255,255,.18); color: #fff; }
+.selo-estrelas { color: #ffc531; letter-spacing: 1px; }
+
+/* Serviços principais */
+.principais { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.principal { display: flex; flex-direction: column; gap: 8px; background: #fff; border: 1px solid #e6eaf2; border-radius: 20px; padding: 22px; text-decoration: none; color: var(--texto, #20262c); box-shadow: 0 2px 6px rgba(18,39,90,.05), 0 12px 28px rgba(18,39,90,.07); transition: transform .15s, border-color .15s; }
+.principal:hover { transform: translateY(-2px); border-color: var(--ms-laranja); }
+.principal b { color: var(--ms-azul); font-size: 1.2rem; }
+.principal span { color: #4b5560; line-height: 1.5; }
+.principal i { font-style: normal; color: #d9480f; font-weight: 700; margin-top: auto; }
+.principal.destaque { background: linear-gradient(160deg, var(--ms-azul), var(--ms-azul-2)); border-color: transparent; }
+.principal.destaque b, .principal.destaque span { color: #fff; }
+.principal.destaque i { color: #ffb38f; }
+
+/* Avaliações */
+.aval-resumo { font-size: 1.05rem; margin-bottom: 14px; }
+.aval-resumo b { color: var(--ms-laranja); font-size: 1.25rem; }
+.aval-grade { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.aval { margin: 0; background: var(--ms-claro); border: 1px solid #e6eaf2; border-radius: 16px; padding: 16px 18px; display: flex; flex-direction: column; gap: 8px; }
+.aval-estrelas { color: #f5a623; letter-spacing: 2px; font-size: 1rem; }
+.aval blockquote { margin: 0; color: #20262c; line-height: 1.5; font-size: .97rem; }
+.aval figcaption { color: #5b6680; font-size: .85rem; font-weight: 600; margin-top: auto; }
+.aval-links { margin-top: 14px; font-weight: 600; }
+.aval-links a { color: #d9480f; }
+
+/* Passos (fora das páginas de wallbox) */
+.passos { counter-reset: p; display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); margin: 0; padding: 0; list-style: none; }
+.passos li { counter-increment: p; position: relative; background: var(--ms-claro); border: 1px solid #e6eaf2; border-radius: 18px; padding: 18px; margin: 0; line-height: 1.5; }
+.card .passos li { padding-left: 18px; }
+.passos li::before { content: counter(p); position: static; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 12px; background: var(--ms-azul); color: #fff; font-weight: 800; margin-bottom: 10px; transform: none; }
+.passos b { display: block; color: var(--ms-azul); margin-bottom: 4px; }
+
+/* Bloco de botões no fim da página principal */
+.msf-tel { background: var(--ms-laranja) !important; }
+
+.secao-ev .card::after { background: linear-gradient(90deg, var(--ms-laranja), #ff9a6b); }
+.secao-ev .card { border-top-color: transparent; }
+
+.wb .btn-phone { background: var(--ms-laranja); color: #fff; border-color: var(--ms-laranja); }
